@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-14)
+## Unreleased (2026-12-10)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`7a4d275`](https://github.com/stdlib-js/stdlib/commit/7a4d275af433df945b70c9eb977faf752af6a2d9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bernoulli/entropy` [(#17118)](https://github.com/stdlib-js/stdlib/pull/17118) _(by Razeen Shaheed)_
 -   [`44c4f25`](https://github.com/stdlib-js/stdlib/commit/44c4f255aef7e272827a76535fe97a80b466c878) - **chore:** fix EditorConfig lint errors [(#16587)](https://github.com/stdlib-js/stdlib/pull/16587) _(by Hayabusa)_
 -   [`28a24a0`](https://github.com/stdlib-js/stdlib/commit/28a24a0ff1e1f1a7df0d87582158f253bd7aedf3) - **test:** migrate `stats/base/dists/bernoulli/entropy` to ULP-based assertions [(#15305)](https://github.com/stdlib-js/stdlib/pull/15305) _(by Athan Reines)_
 -   [`ee1f1a7`](https://github.com/stdlib-js/stdlib/commit/ee1f1a7b7d7de0dba506731a05698e0bb43b2d1c) - **docs:** fix wrong section order in `stats/base/dists` and `stats/strided` READMEs _(by Philipp Burckhardt)_
@@ -39,11 +40,12 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Hayabusa
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
